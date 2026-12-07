@@ -1,0 +1,85 @@
+const users = [
+  {
+    id: 1,
+    name: "Rabia ",
+    email: "rabia@gmail.com",
+    phone: "03001234567",
+    gender: "Female",
+    status: "Active",
+  },
+  {
+    id: 2,
+    name: "Sara",
+    email: "sara@gmail.com",
+    phone: "03123456789",
+    gender: "Female",
+    status: "Active",
+  },
+  {
+    id: 3,
+    name: "Ahmed",
+    email: "ahmed@gmail.com",
+    phone: "03331234567",
+    gender: "Male",
+    status: "Inactive",
+  },
+  {
+    id: 4,
+    name: "Ayesha",
+    email: "ayesha@gmail.com",
+    phone: "03451234567",
+    gender: "Female",
+    status: "Active",
+  },
+   {
+    id: 5,
+    name: "Zainab",
+    email: "zainab@gmail.com",
+    phone: "03451234567",
+    gender: "Female",
+    status: "Active",
+  },
+   {
+    id: 6,
+    name: "Aamna",
+    email: "aamna@gmail.com",
+    phone: "03451234567",
+    gender: "Female",
+    status: "Inactive",
+  },
+   {
+    id: 7,
+    name: "Hamza",
+    email: "hamza@gmail.com",
+    phone: "03451234567",
+    gender: "Male",
+    status: "Active",
+  },
+   {
+    id: 8,
+    name: "Aqsa",
+    email: "aqsa@gmail.com",
+    phone: "03451234567",
+    gender: "Female",
+    status: "Active",
+  },
+   {
+    id: 9,
+    name: "Usman",
+    email: "usman@gmail.com",
+    phone: "03451234567",
+    gender: "Male",
+    status: "Inactive",
+  },
+   {
+    id: 10,
+    name: "Alisha",
+    email: "alisha@gmail.com",
+    phone: "03451234567",
+    gender: "Female",
+    status: "Active",
+  }
+];
+
+
+export default users;
